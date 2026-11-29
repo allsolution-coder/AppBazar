@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+Disallow: /staff
+Disallow: /admin
+Disallow: /seller
+Disallow: /buyer
+Disallow: /account
+Disallow: /fee
+Disallow: /cart
+Disallow: /login
+Disallow: /payment/
+
+Sitemap: https://appbazaar-web.onrender.com/sitemap.xml

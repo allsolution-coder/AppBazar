@@ -3,6 +3,7 @@ import { Link, NavLink, Route, Routes, useLocation, useNavigate } from "react-ro
 import { useAuth } from "./auth";
 import { useCart } from "./cart";
 import { RequireRole } from "./ui";
+import { useRouteSeo } from "./seo";
 import Home from "./pages/Home";
 import Browse from "./pages/Browse";
 import Product from "./pages/Product";
@@ -25,6 +26,7 @@ export default function App() {
   const nav = useNavigate();
   const { pathname } = useLocation();
   useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
+  useRouteSeo();
 
   const theme = () => {
     const r = document.documentElement;
