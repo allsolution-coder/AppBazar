@@ -5,6 +5,7 @@ import { useAuth } from "../auth";
 import { useCart } from "../cart";
 import { COL } from "../constants";
 import { Loading, fmtSize, stars, usd, useToast } from "../ui";
+import { useProductSeo } from "../seo";
 
 export default function Product() {
   const { id } = useParams();
@@ -16,6 +17,7 @@ export default function Product() {
   const [bought, setBought] = useState(false);
   const [err, setErr] = useState("");
   const p = product.data;
+  useProductSeo(p, id);
 
   useEffect(() => {
     setBought(false);
