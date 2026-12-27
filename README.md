@@ -2,6 +2,8 @@
 
 A digital marketplace where developers and studios sell software, apps, SaaS products, website templates, AI tools and services, and buyers pay and download what they bought.
 
+**Live site: [appbazaar-web.onrender.com](https://appbazaar-web.onrender.com)**
+
 Built with **Spring Boot 3 (Java 21)**, **PostgreSQL** and **React (Vite)**.
 
 ![Home page](docs/screenshots/home.png)
@@ -158,5 +160,7 @@ See [DEPLOY.md](DEPLOY.md): Render (backend and frontend), Neon (database), Supa
 ## Author
 
 Built by Ashish Patil as a full-stack portfolio project.
+
+Try it live: [AppBazaar](https://appbazaar-web.onrender.com)
 
 Released under the [MIT License](LICENSE).
