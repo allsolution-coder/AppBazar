@@ -6,6 +6,8 @@ spring:
     hikari:
       maximum-pool-size: ${DB_POOL:5}
       max-lifetime: 240000   # recycle connections before a sleeping free database drops them
+      minimum-idle: 0        # do not reconnect in the background, so a free Neon database can scale to zero
+      idle-timeout: 60000    # close idle connections after 1 minute
   jpa:
     hibernate:
       ddl-auto: update
